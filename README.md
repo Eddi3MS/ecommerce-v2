@@ -1,8 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 Next.js E-Commerce Simulation
 
-## Getting Started
+A simple e-commerce flow built with **Next.js 16**, simulating a user’s journey from registration and login to their first purchase — including cart management, state persistence, and product interactions.
 
-First, run the development server:
+This project focuses on **frontend logic and user experience**, skipping backend complexity such as databases or address collection, to demonstrate practical React and Next.js usage with clean architecture and modern tooling.
+
+---
+
+## 🚀 Tech Stack
+
+- **Next.js 16** (App Router)
+- **React 19**
+- **Zustand** for state management (with localStorage persistence)
+- **Tailwind CSS** for styling
+- **Shadcn/UI** components
+- **Radix UI** primitives
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+# or
+yarn
+# or
+pnpm install
+```
+
+### 2. Run the development server
 
 ```bash
 npm run dev
@@ -10,27 +37,46 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000)
+in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can now edit files — the app supports hot reload, so changes appear instantly.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Run the production build
 
-## Learn More
+To test the optimized version:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build && npm run start
+# or
+yarn build && yarn start
+# or
+pnpm build && pnpm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧠 About the Project
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is a **frontend-only simulation**, built to demonstrate:
 
-## Deploy on Vercel
+- Authentication flow (register & login)
+- Cart and checkout logic
+- Persistent state with **Zustand + localStorage**
+- Clean UI with **Shadcn** and **Radix**
+- Responsive layout with **Tailwind CSS**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+No backend or database is used — data exists only in memory or browser storage.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 💬 Want to see more?
+
+If you'd like to explore **full-stack projects** including:
+
+- Database integrations (PostgreSQL, Prisma, Firebase, etc.)
+- File storage and optimization
+- Real-time communication (WebSockets, SSE)
+- Form validation and backend APIs
+
+→ [Contact me](https://www.edsonmarcelo.com.br) for advanced demos or collaborations.
